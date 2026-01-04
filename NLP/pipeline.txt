@@ -1,0 +1,24 @@
+1. Data Collection / Loading
+
+2. Text Cleaning (task-dependent)
+   - Lowercasing
+   - Remove URLs / HTML
+   - Remove punctuation / special chars (carefully)
+   - Optional: stopwords, numbers, emojis, spelling correction
+
+3. Tokenization
+
+4. Train–Test Split
+
+5. Vectorization
+   - Bag of Words (CountVectorizer)
+   - TfidfVectorizer (+ optional n-grams)
+
+6. Model Training
+   - Multinomial Naive Bayes
+   - Logistic Regression
+   - Linear SVM
+
+7. Evaluation
+   - Precision / Recall / F1
+   - Confusion Matrix

@@ -1,0 +1,74 @@
+Core Machine Learning Pipeline (Classical ML)
+
+1. Problem Definition
+   - Define task type (classification / regression)
+   - Identify target variable
+   - Define objective and constraints
+   - Select evaluation metrics
+
+2. Data Collection / Loading
+   - Load raw dataset
+   - Identify features and target
+   - Inspect data schema
+
+3. Basic Data Cleaning (Rule-Based)
+   - Remove duplicate records
+   - Fix incorrect data types
+   - Handle obvious invalid values
+   - Drop irrelevant columns
+   - Basic string cleanup (if any)
+
+4. Train–Test Split
+   - Split data into train and test sets
+   - Apply stratification if needed
+   - IMPORTANT: Split before any data-driven preprocessing
+
+5. Data Preprocessing (Fit on Train Only)
+   - Handle missing values (imputation)
+   - Encode categorical variables
+   - Feature scaling (standardization / normalization)
+   - Feature transformation (log, binning, etc.)
+   - Dimensionality reduction (optional)
+
+6. Feature Engineering
+   - Create new features
+   - Feature selection
+   - Remove multicollinearity (if needed)
+
+7. Model Selection
+   - Choose baseline models
+   - Choose advanced classical models
+   - Define hyperparameter search space
+
+8. Model Training
+   - Train model on training data
+   - Use cross-validation if required
+
+9. Model Evaluation
+   - Classification:
+       • Accuracy
+       • Precision / Recall / F1-score
+       • ROC-AUC
+       • Confusion Matrix
+   - Regression:
+       • MAE
+       • MSE / RMSE
+       • R²
+
+10. Error Analysis
+    - Analyze mispredictions
+    - Diagnose bias vs variance
+    - Check overfitting / underfitting
+
+11. Hyperparameter Tuning
+    - GridSearchCV / RandomizedSearchCV
+    - Cross-validation
+
+12. Model Finalization
+    - Select best model
+    - Retrain on full training data
+    - Save model and preprocessing artifacts
+
+13. Inference / Deployment (Optional)
+    - Load saved model
+    - Perform batch or API predictions
